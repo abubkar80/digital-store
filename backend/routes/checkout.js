@@ -7,19 +7,19 @@ const PRODUCTS = {
     name: 'Web3 Starter Guide',
     description: 'The complete beginner guide to Web3, DeFi, and blockchain.',
     price: 999,
-    downloadUrl: 'https://your-storage.com/web3-starter-guide.pdf',
+    downloadUrl: 'https://drive.google.com/uc?export=download&id=1x4euzCdjX2dXM8gzWlEb0v5Nd1hPTUMN',
   },
   'ai-prompt-pack': {
     name: 'AI Prompt Pack (50 prompts)',
     description: '50 battle-tested prompts for productivity, writing, and research.',
     price: 499,
-    downloadUrl: 'https://your-storage.com/ai-prompt-pack.zip',
+    downloadUrl: 'https://drive.google.com/uc?export=download&id=180uasLxJBH_WmaL-B75AMwJzNLGelvjr',
   },
   'blockchain-explainer': {
     name: 'Blockchain Explainer Deck',
     description: 'A 30-slide deck for teaching blockchain to non-technical audiences.',
     price: 1499,
-    downloadUrl: 'https://your-storage.com/blockchain-explainer.pdf',
+    downloadUrl: 'https://drive.google.com/uc?export=download&id=1Dijpr85RsFvX1wzNK3kZNYTWrYPleVGj',
   },
 };
 
